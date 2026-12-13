@@ -1,0 +1,12 @@
+# Pit Wall theme (dark, F1 red). Presentation only; see f1rag/ui.py for the CSS and animations.
+[theme]
+base = "dark"
+primaryColor = "#E10600"
+backgroundColor = "#0B0B10"
+secondaryBackgroundColor = "#15151E"
+textColor = "#F2F2F5"
+borderColor = "#2C2C3A"
+baseRadius = "medium"
+
+[client]
+toolbarMode = "minimal"
